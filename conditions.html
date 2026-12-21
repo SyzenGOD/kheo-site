@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Conditions d’utilisation — Kheo</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <style>
+@font-face { font-family: 'PassionOne'; src: url('./fonts/PassionOne-Black.ttf') format('truetype'); font-weight: 900; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url('./fonts/Barlow-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url('./fonts/Barlow-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url('./fonts/Barlow-Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+
+:root {
+  --bg: #F5ECDD;
+  --surface: #FCF7EF;
+  --elevated: #EBDFCB;
+  --accent: #5B4A8C;
+  --on-accent: #FCF7EF;
+  --text: #2D254B;
+  --muted: #564C72;
+  --border: #CDBEA6;
+  --record: #B07D12;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #2D254B;
+    --surface: #382F59;
+    --elevated: #4A3F6B;
+    --accent: #F2C994;
+    --on-accent: #2D254B;
+    --text: #F8F6EC;
+    --muted: #D0C8DC;
+    --border: #746689;
+    --record: #E0B341;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Barlow', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+}
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 28px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--text);
+}
+.brand img {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+}
+.brand-name {
+  font-family: 'PassionOne', sans-serif;
+  font-size: 32px;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+@media (max-width: 420px) { nav { gap: 10px; } nav a { font-size: 15px; } }
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 2px;
+}
+nav a.active, nav a:hover {
+  color: var(--accent);
+}
+h1, h2 {
+  font-family: 'PassionOne', sans-serif;
+  letter-spacing: 0.5px;
+  line-height: 1.08;
+  margin: 0 0 12px;
+}
+h1 { font-size: 46px; }
+h2 { font-size: 26px; margin-top: 8px; }
+.lead {
+  font-size: 19px;
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin-bottom: 16px;
+}
+.card p { margin: 8px 0 0; color: var(--muted); }
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  background: var(--accent);
+  color: var(--on-accent);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 12px 18px;
+  border-radius: 12px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+.kpi {
+  font-family: 'PassionOne', sans-serif;
+  font-size: 42px;
+  line-height: 1;
+  color: var(--accent);
+}
+.kpi.gold { color: var(--record); }
+footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--muted);
+}
+footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">
+        <img src="./icon.png" alt="Logo Kheo" />
+        <span class="brand-name">KHEO</span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a href="./index.html" class="">Accueil</a>
+        <a href="./assistance.html" class="">Assistance</a>
+        <a href="./confidentialite.html" class="">Confidentialité</a>
+        <a href="./conditions.html" class="active">Conditions</a>
+      </nav>
+    </header>
+    <main>
+    <div class="eyebrow">MISE À JOUR · 21 décembre 2026</div>
+    <h1>CONDITIONS</h1>
+    <p class="lead">Les règles simples pour utiliser Kheo et Kheo Pro.</p>
+    
+    <article class="card" id="service">
+      <h2>Ce que fait Kheo</h2>
+      <p>Kheo est un carnet de musculation : programmes, séances, records, courbes et mensurations. Éditeur : Éditeur indépendant — Kheo. En l’utilisant, tu acceptes ces conditions.</p>
+    </article>
+  
+
+    <article class="card" id="abonnement">
+      <h2>Kheo Pro</h2>
+      <p>Kheo Pro donne accès à toute l’app. Il existe en abonnement mensuel, en abonnement annuel et en achat unique à vie. Le prix exact, dans ta monnaie, est affiché avant l’achat. Quand un essai gratuit est proposé, sa durée et le prix qui suit sont affichés avant de confirmer.</p>
+    </article>
+  
+
+    <article class="card" id="renouvellement">
+      <h2>Renouvellement et résiliation</h2>
+      <p>Le paiement passe par la boutique de ton téléphone. Un abonnement se renouvelle tout seul à la fin de chaque période, sauf si tu le résilies au moins 24 heures avant. Tu le résilies à tout moment dans les abonnements de ton compte Google Play ou App Store, et tu gardes l’accès jusqu’à la fin de la période payée. Un essai non résilié devient un abonnement payant. Supprimer ton compte Kheo ne résilie pas l’abonnement. L’achat à vie ne se renouvelle pas.</p>
+    </article>
+  
+
+    <article class="card" id="remboursement">
+      <h2>Remboursement</h2>
+      <p>Les remboursements se demandent à la boutique où tu as payé, selon ses règles et tes droits de consommateur.</p>
+    </article>
+  
+
+    <article class="card" id="sante">
+      <h2>Santé</h2>
+      <p>Kheo n’est pas un dispositif médical : l’app ne diagnostique, ne traite et ne prévient aucune maladie. Les fiches et les calculs sont des repères. Demande l’avis d’un médecin avant de commencer ou de reprendre un entraînement, et arrête en cas de douleur inhabituelle.</p>
+    </article>
+  
+
+    <article class="card" id="donnees">
+      <h2>Tes données</h2>
+      <p>Ton carnet t’appartient. Tu peux l’exporter et supprimer ton compte depuis l’app. Le détail est dans la politique de confidentialité.</p>
+    </article>
+  
+
+    <article class="card" id="contact">
+      <h2>Contact et droit applicable</h2>
+      <p>Ces conditions suivent le droit français, sans te priver des protections obligatoires de ton pays. Une question ? Écris à kheo.app.contact@gmail.com.</p>
+    </article>
+  
+  </main>
+    <footer>
+      <p>Éditeur indépendant — Kheo · Contact : <a href="mailto:kheo.app.contact@gmail.com">kheo.app.contact@gmail.com</a></p>
+      <p>Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis) · Mise à jour : 21 décembre 2026</p>
+    </footer>
+  </div>
+</body>
+</html>
