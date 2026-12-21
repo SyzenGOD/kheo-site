@@ -82,6 +82,7 @@ nav {
   flex-wrap: wrap;
   gap: 16px;
 }
+@media (max-width: 420px) { nav { gap: 10px; } nav a { font-size: 15px; } }
 nav a {
   color: var(--muted);
   text-decoration: none;
@@ -164,58 +165,77 @@ footer a { color: var(--accent); }
         <a href="./index.html" class="">Accueil</a>
         <a href="./assistance.html" class="">Assistance</a>
         <a href="./confidentialite.html" class="active">Confidentialité</a>
+        <a href="./conditions.html" class="">Conditions</a>
       </nav>
     </header>
     <main>
-    <div class="eyebrow">MISE À JOUR · 10 décembre 2026</div>
+    <div class="eyebrow">MISE À JOUR · 21 décembre 2026</div>
     <h1>CONFIDENTIALITÉ</h1>
     <p class="lead">Voici exactement comment Kheo traite, stocke et protège tes données d'entraînement.</p>
     
     <article class="card" id="local">
       <h2>Carnet sur ton appareil</h2>
-      <p>Kheo enregistre d’abord tes séances, séries, charges, mensurations, objectifs et réglages dans la base locale SQLite de ton téléphone. Tu peux t’entraîner sans réseau : aucune attente serveur n’interrompt une série.</p>
+      <p>Kheo enregistre d’abord ton carnet dans une base locale, sur ton téléphone : séances, séries, charges, notes, programmes, salles, objectifs, réglages, prénom si tu l’indiques, poids, taille, mensurations et masse grasse. Sans compte, ces données ne quittent pas ton téléphone. Si tu as activé la sauvegarde de ton téléphone, elle peut en contenir une copie.</p>
     </article>
   
 
     <article class="card" id="compte">
-      <h2>Compte et sauvegarde dans l’Union européenne</h2>
-      <p>Lorsque tu te connectes avec Apple ou Google, ton identifiant sert uniquement à rattacher et synchroniser ton carnet sur notre infrastructure Supabase hébergée en Union européenne (Francfort), protégée par un cloisonnement strict par utilisateur (Row Level Security). Aucune donnée n’est partagée ni vendue.</p>
+      <h2>Compte et sauvegarde en ligne (facultatifs)</h2>
+      <p>Le compte n’est jamais obligatoire. Si tu te connectes avec ton identifiant Apple (ou ton compte Google, quand ce choix est proposé), Kheo reçoit un identifiant, ton adresse e-mail (ou son adresse masquée) et ton nom si tu l’acceptes. Ils servent uniquement à sauvegarder et synchroniser ton carnet. La copie est hébergée en Suisse (Zurich), pays que la Commission européenne reconnaît comme offrant une protection adéquate. Chaque compte ne peut lire que ses propres lignes.</p>
+    </article>
+  
+
+    <article class="card" id="sante">
+      <h2>Données de forme et de santé</h2>
+      <p>Ton poids, tes mensurations et ta masse grasse servent seulement à afficher tes courbes et tes calculs. Ils ne sont copiés en ligne que si tu te connectes, ce qui vaut accord. Tu peux retirer cet accord à tout moment en supprimant ton compte. Ils ne sont jamais vendus, ni utilisés pour de la publicité, du profilage ou de la recherche.</p>
     </article>
   
 
     <article class="card" id="abonnements">
-      <h2>Abonnements et achats (zéro publicité)</h2>
-      <p>Kheo ne contient aucune publicité et aucun traceur publicitaire. Les achats et abonnements Kheo Pro sont traités par Apple (App Store) ou Google (Play Store) via RevenueCat, en utilisant uniquement un identifiant anonyme ou ton identifiant de compte pour vérifier tes droits et permettre la restauration d’achat.</p>
+      <h2>Abonnements et achats</h2>
+      <p>Le paiement est traité par la boutique de ton téléphone (Apple ou Google) : Kheo ne voit jamais ta carte bancaire. Notre prestataire RevenueCat vérifie tes droits à partir d’un identifiant technique (celui de ton compte si tu es connecté), de l’historique de tes achats Kheo et d’informations techniques sur ton appareil (modèle, système, pays de la boutique). Kheo ne contient aucune publicité et aucun traceur publicitaire.</p>
+    </article>
+  
+
+    <article class="card" id="prestataires">
+      <h2>Nos prestataires</h2>
+      <p>Trois prestataires traitent des données pour Kheo, uniquement pour faire marcher l’app et avec un niveau de protection au moins égal à celui décrit ici : Supabase (compte et sauvegarde, en Suisse (Zurich)), RevenueCat (vérification des achats, États-Unis) et Expo (mises à jour de l’app, États-Unis : version de l’app, système et identifiant d’installation aléatoire). Les transferts hors d’Europe reposent sur les garanties prévues par le RGPD. Aucune donnée n’est vendue.</p>
     </article>
   
 
     <article class="card" id="export">
       <h2>Export de tes données</h2>
-      <p>L’export CSV se prépare localement en lecture seule. Le fichier ne quitte l’application que lorsque tu décides de le partager via la feuille système de ton téléphone. Il peut contenir tes notes et mensurations : choisis son destinataire avec soin.</p>
+      <p>L’export CSV se prépare sur ton téléphone, en lecture seule. Le texte ne quitte l’app que lorsque tu décides de le partager. Il peut contenir tes notes et tes mensurations : choisis son destinataire avec soin.</p>
     </article>
   
 
     <article class="card" id="suppression">
-      <h2>Supprimer ton compte et tes données</h2>
-      <p>Tu peux supprimer ton compte à tout moment depuis Profil &gt; Mon compte &gt; Supprimer mon compte (toutes tes lignes cloud sont effacées et ton accès Apple est révoqué). Tu peux aussi demander l’effacement par e-mail à kheo.app.contact@gmail.com depuis l’adresse liée à ton compte.</p>
+      <h2>Conservation et suppression</h2>
+      <p>Le carnet local reste sur ton téléphone jusqu’à ce que tu le supprimes ou que tu désinstalles l’app. La copie en ligne est gardée tant que ton compte existe. Tu peux supprimer ton compte à tout moment depuis Profil &gt; Mon compte &gt; Supprimer mon compte : tes données en ligne sont effacées et, si tu t’étais connecté avec Apple, cet accès est révoqué. Tu peux aussi le demander par e-mail à kheo.app.contact@gmail.com, depuis l’adresse liée à ton compte. Les justificatifs d’achat restent chez la boutique et chez RevenueCat le temps exigé par la loi.</p>
     </article>
   
 
     <article class="card" id="droits">
       <h2>Tes droits (RGPD et CNIL)</h2>
-      <p>Conformément au RGPD, tu disposes d’un droit d’accès, de rectification, de portabilité et d’effacement de tes données. Tu peux exercer ces droits à l’adresse kheo.app.contact@gmail.com. En cas de désaccord, tu peux saisir l’autorité de contrôle compétente (la CNIL en France).</p>
+      <p>Tes données sont traitées pour te fournir l’app (contrat) et, pour les données de santé copiées en ligne, avec ton accord. Tu as un droit d’accès, de rectification, de portabilité, d’opposition, de limitation et d’effacement. Écris à kheo.app.contact@gmail.com : réponse sous un mois. En cas de désaccord, tu peux saisir la CNIL ou l’autorité de ton pays.</p>
+    </article>
+  
+
+    <article class="card" id="age">
+      <h2>Âge</h2>
+      <p>Kheo ne s’adresse pas aux enfants. Avant 15 ans, il faut l’accord d’un parent pour créer un compte.</p>
     </article>
   
 
     <article class="card" id="mentions">
       <h2>Mentions légales et hébergement</h2>
-      <p>Application éditée par Éditeur indépendant — Kheo. Contact : kheo.app.contact@gmail.com. Le présent site d’information et d’assistance est hébergé sur GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis).</p>
+      <p>Éditeur : Éditeur indépendant — Kheo. Contact : kheo.app.contact@gmail.com. Le site d’information et d’assistance est hébergé sur GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis).</p>
     </article>
   
   </main>
     <footer>
       <p>Éditeur indépendant — Kheo · Contact : <a href="mailto:kheo.app.contact@gmail.com">kheo.app.contact@gmail.com</a></p>
-      <p>Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis) · Mise à jour : 10 décembre 2026</p>
+      <p>Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis) · Mise à jour : 21 décembre 2026</p>
     </footer>
   </div>
 </body>

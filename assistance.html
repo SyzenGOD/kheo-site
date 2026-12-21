@@ -82,6 +82,7 @@ nav {
   flex-wrap: wrap;
   gap: 16px;
 }
+@media (max-width: 420px) { nav { gap: 10px; } nav a { font-size: 15px; } }
 nav a {
   color: var(--muted);
   text-decoration: none;
@@ -164,6 +165,7 @@ footer a { color: var(--accent); }
         <a href="./index.html" class="">Accueil</a>
         <a href="./assistance.html" class="active">Assistance</a>
         <a href="./confidentialite.html" class="">Confidentialité</a>
+        <a href="./conditions.html" class="">Conditions</a>
       </nav>
     </header>
     <main>
@@ -177,12 +179,17 @@ footer a { color: var(--accent); }
     </article>
     <article class="card" id="supprimer-compte">
       <h2>Supprimer mon compte</h2>
-      <p>Tu peux supprimer immédiatement ton compte et toutes tes données synchronisées dans l'application : <strong>Profil → Mon compte → Supprimer mon compte</strong> (taper SUPPRIMER pour confirmer). Ton accès « Se connecter avec Apple » est également révoqué.</p>
+      <p>Tu peux supprimer immédiatement ton compte et toutes tes données synchronisées dans l'application : <strong>Profil → Mon compte → Supprimer mon compte</strong> (taper SUPPRIMER pour confirmer). Si tu t'étais connecté avec Apple, cet accès est également révoqué.</p>
+      <p>Données effacées : identifiant, e-mail, nom, programmes, séances, séries, notes, salles, objectifs, réglages et mensurations. Les justificatifs d'achat restent chez la boutique et chez RevenueCat le temps exigé par la loi. Supprimer le compte ne résilie pas l'abonnement.</p>
       <p>Si tu n'as plus accès à l'application, envoie un e-mail depuis l'adresse liée à ton compte à <a href="mailto:kheo.app.contact@gmail.com?subject=Kheo%20%E2%80%94%20Suppression%20de%20compte">kheo.app.contact@gmail.com</a>. Les données associées sont effacées sous 7 jours.</p>
     </article>
     <article class="card">
       <h2>Restaurer un achat Kheo Pro</h2>
       <p>Si tu changes de téléphone ou réinstalles l'application, ouvre <strong>Profil → Mon compte</strong> (ou le paywall) puis appuie sur <strong>Restaurer un achat</strong> avec le même identifiant Apple ou Google.</p>
+    </article>
+    <article class="card" id="resilier">
+      <h2>Résilier l'abonnement</h2>
+      <p>Ouvre <strong>Profil → Mon compte → Gérer ou résilier l'abonnement</strong>, ou les abonnements de ton compte App Store ou Google Play. Tu gardes l'accès jusqu'à la fin de la période payée.</p>
     </article>
     <article class="card">
       <h2>Mentions légales</h2>
@@ -191,7 +198,7 @@ footer a { color: var(--accent); }
   </main>
     <footer>
       <p>Éditeur indépendant — Kheo · Contact : <a href="mailto:kheo.app.contact@gmail.com">kheo.app.contact@gmail.com</a></p>
-      <p>Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis) · Mise à jour : 10 décembre 2026</p>
+      <p>Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis) · Mise à jour : 21 décembre 2026</p>
     </footer>
   </div>
 </body>
